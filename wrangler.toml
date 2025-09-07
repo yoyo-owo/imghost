@@ -1,0 +1,9 @@
+name = "img"
+main = "./src/index.js"
+compatibility_date = "2022-11-08"
+
+kv_namespaces = [
+  { binding = "imghost", id = "62d3d81efb6e4e928a1187f22616b83b"}
+]
+[site]
+bucket = "./static/dist"
